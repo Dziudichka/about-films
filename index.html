@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книга смачних рецептів</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: #f4f2ef;
+            font-family: "Segoe UI", sans-serif;
+            color: #333;
+        }
+
+        /* ======== Головний заголовок ======== */
+        .hero {
+            background: url("https://images.unsplash.com/photo-1498579809087-ef1e558fd1da?auto=format&w=1400") center/cover;
+            height: 340px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 0 3px 10px rgba(0,0,0,0.6);
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            margin: 0;
+            font-weight: 800;
+        }
+
+        .hero p {
+            font-size: 22px;
+            margin-top: 10px;
+        }
+
+        /* ======== Контейнер ======== */
+        h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-top: 30px;
+            color: #ff7b00;
+        }
+
+        /* ======== Сітка рецептів ======== */
+        .recipes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        .card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 15px;
+            color: #ff7b00;
+        }
+
+        .card p {
+            margin: 0 15px 15px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ======== Великий красивий заголовок ======== -->
+<div class="hero">
+    <h1>Книга смачних рецептів</h1>
+    <p>Добірка найкращих страв з усього світу</p>
+</div>
+
+<h2>Великі рецепти з фото</h2>
+
+<!-- ======== РЕЦЕПТИ ======== -->
+<div class="recipes">
+
+    <!-- 1. Борщ -->
+    <div class="card">
+        <img src="./br.jpg">
+        <h3>Український борщ</h3>
+        <p><b>Інгредієнти:</b> м'ясо, буряк, картопля, морква, капуста, цибуля, томат.</p>
+        <p><b>Приготування:</b> Зварити бульйон, додати овочі, тушкувати 40–50 хв.</p>
+    </div>
+
+    <!-- 2. Паста Карбонара -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1604908177522-4326fbb4d7cb?auto=format&w=900">
+        <h3>Паста Карбонара</h3>
+        <p><b>Інгредієнти:</b> паста, бекон, яйця, сир пармезан.</p>
+        <p><b>Приготування:</b> Змішати соус із яєць та сиру, додати до гарячої пасти.</p>
+    </div>
+
+    <!-- 3. Салат Олів'є -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1634733988134-967bbf75e84e?auto=format&w=900">
+        <h3>Салат Олів’є</h3>
+        <p><b>Інгредієнти:</b> картопля, ковбаса, яйця, огірки, горошок.</p>
+        <p><b>Приготування:</b> Подрібнити всі інгредієнти та змішати з майонезом.</p>
+    </div>
+
+    <!-- 4. Піцца Маргарита -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1601924928383-9c3c18d321c5?auto=format&w=900">
+        <h3>Піцца Маргарита</h3>
+        <p><b>Інгредієнти:</b> тісто, томатний соус, моцарела, базилік.</p>
+        <p><b>Приготування:</b> Запекти 12 хв у духовці при 250°C.</p>
+    </div>
+
+    <!-- 5. Млинці -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1565895405227-31c53ae39c63?auto=format&w=900">
+        <h3>Млинці</h3>
+        <p><b>Інгредієнти:</b> молоко, яйця, борошно, цукор.</p>
+        <p><b>Приготування:</b> Замішати тісто, обсмажувати на пательні.</p>
+    </div>
+
+    <!-- 6. Шаурма -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1574920746621-d44c4b8f9a5f?auto=format&w=900">
+        <h3>Домашня шаурма</h3>
+        <p><b>Інгредієнти:</b> лаваш, курка, овочі, соус часниковий.</p>
+        <p><b>Приготування:</b> Загорнути інгредієнти та обсмажити.</p>
+    </div>
+
+    <!-- 7. Суп місо -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1604908813251-f6f3e8d1e9c5?auto=format&w=900">
+        <h3>Місо суп</h3>
+        <p><b>Інгредієнти:</b> місо паста, тофу, водорості, зелена цибуля.</p>
+        <p><b>Приготування:</b> Додати пасту в гарячий бульйон, покласти інше.</p>
+    </div>
+
+    <!-- 8. Стейк -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1553163147-622ab57e7c74?auto=format&w=900">
+        <h3>Стейк Рібай</h3>
+        <p><b>Інгредієнти:</b> яловичина, масло, сіль, перець.</p>
+        <p><b>Приготування:</b> Обсмажити по 3 хв з кожного боку.</p>
+    </div>
+
+    <!-- 9. Чизкейк -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1609091839319-bf69d530ff49?auto=format&w=900">
+        <h3>Чизкейк Нью-Йорк</h3>
+        <p><b>Інгредієнти:</b> сир філадельфія, печиво, яйця, ваніль.</p>
+        <p><b>Приготування:</b> Запекти на водяній бані 1 год.</p>
+    </div>
+
+    <!-- 10. Рамен -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1607631502734-df2f7d017d9a?auto=format&w=900">
+        <h3>Японський рамен</h3>
+        <p><b>Інгредієнти:</b> бульйон, локшина, яйце, м'ясо.</p>
+        <p><b>Приготування:</b> Варити локшину і додати до гарячого бульйону.</p>
+    </div>
+
+    <!-- 11. Плов -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1631515243349-96e05e9b52bb?auto=format&w=900">
+        <h3>Узбекський плов</h3>
+        <p><b>Інгредієнти:</b> рис, морква, цибуля, м'ясо.</p>
+        <p><b>Приготування:</b> Тушкувати м'ясо, додати рис і воду.</p>
+    </div>
+
+    <!-- 12. Суші -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1601315379737-29be48c1e64c?auto=format&w=900">
+        <h3>Суші роли</h3>
+        <p><b>Інгредієнти:</b> рис, норі, лосось, огірок.</p>
+        <p><b>Приготування:</b> Загорнути у рулет та нарізати.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
+
+
+
+
+
